@@ -15,18 +15,6 @@
    - CatBoost는 첫 번째 셀에서 자동 설치됩니다. (약 20~30초)
    - 전체 실행 시간은 약 1~2분입니다.
 
-> 버튼이 안 보이면 Colab에서 **파일 → GitHub에서 노트북 열기**를 선택하고
-> `taeyun3250/MLproject`를 입력한 뒤 `outlier_experiment.ipynb`를 선택하세요.
-
-## 폴더 구조
-
-```
-MLproject/
-├── outlier_experiment.ipynb   # 실험 코드 (주석 포함)
-├── README.md                  # 설명 및 실행 방법
-└── data/
-    └── ai4i2020.csv           # AI4I 2020 Predictive Maintenance Dataset
-```
 
 ## 데이터
 
